@@ -16,6 +16,10 @@ $$
 
 Report the timing residual $\Delta T = T_{\mathrm{observed}} - T_n$ alongside its uncertainty. A negative residual means the star peaked early. Describe which outcomes would support or weaken your explanation.
 
+![Illustrative light curves. The solid blue curve peaks earlier than the dashed gold prediction.](thumbnail.png)
+
+Illustrative data: the solid curve peaks before the dashed prediction. Replace this example with your own figure.
+
 ## Supporting material
 
 Link your data, charts, references, notebooks, or other files here.
