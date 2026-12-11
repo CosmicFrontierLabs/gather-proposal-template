@@ -6,7 +6,7 @@ For a listing thumbnail, add **thumbnail.png** at the repository root. For the t
 
 Write inline math with single dollar signs and display equations between double-dollar lines. The **Validate proposal** Action checks the document, renders equations with KaTeX, and checks the image files on pushes and pull requests. Its result checks formatting and whether the document can be displayed. Scientific correctness, observing feasibility, and allocation of telescope time require review.
 
-Once the GitHub submission flow is available, paste your public repository URL into [gather’s proposal page](https://gather.cosmicfrontier.org/proposals/new). Review the preview before submitting. After you edit the repository, import the updated commit into gather for review.
+Paste your public repository URL into [gather’s proposal page](https://gather.cosmicfrontier.org/proposals/new). Review the preview before submitting. After you edit the repository, import the updated commit into gather for review.
 
 To run the same checks locally with Node.js 22:
 
