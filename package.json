@@ -1,0 +1,15 @@
+{
+  "name": "gather-proposal-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node .github/validation/validate.mjs"
+  },
+  "dependencies": {
+    "katex": "0.19.1",
+    "pngjs": "7.0.0",
+    "remark-math": "6.0.0",
+    "remark-parse": "11.0.0",
+    "unified": "11.0.5"
+  }
+}
