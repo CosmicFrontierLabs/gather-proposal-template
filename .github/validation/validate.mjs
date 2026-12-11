@@ -39,6 +39,8 @@ function checkBlocks(node, first) {
 
 async function validate() {
   const source = new TextDecoder('utf-8', { fatal: true }).decode(await readAsset('proposal.md', 128 * 1024));
+  const forbidden = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f]|\r(?!\n)/u;
+  if (forbidden.test(source)) throw new Error('proposal.md contains an unsupported control character or line ending');
   const doc = unified().use(markdown).use(math).parse(source);
   const title = doc.children[0];
   if (title?.type !== 'heading' || title.depth !== 1 ||
