@@ -14,7 +14,7 @@ $$
 T_n = T_0 + nP.
 $$
 
-Compare the observed peak time with that prediction and its uncertainty. Describe which outcomes would support or weaken your explanation.
+Report the timing residual $\Delta T = T_{\mathrm{observed}} - T_n$ alongside its uncertainty. A negative residual means the star peaked early. Describe which outcomes would support or weaken your explanation.
 
 ## Supporting material
 
