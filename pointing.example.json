@@ -1,0 +1,10 @@
+{
+  "frame": "ICRS",
+  "targets": [
+    {
+      "name": "Replace with your target or field name",
+      "ra_deg": 123.45,
+      "dec_deg": -32.10
+    }
+  ]
+}
