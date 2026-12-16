@@ -6,6 +6,8 @@ import { unified } from 'unified';
 import markdown from 'remark-parse';
 import math from 'remark-math';
 
+import {validatePointing} from "./pointing.mjs";
+
 async function readAsset(path, maxBytes, optional = false) {
   let stat;
   try {
@@ -50,6 +52,8 @@ async function validate() {
     throw new Error('Start proposal.md with "# Your title" (plain text, up to 160 characters)');
   }
   checkBlocks(doc, title);
+  const pointing = await readAsset('pointing.json', 16 * 1024, true);
+  if (pointing) validatePointing(pointing);
   for (const path of ['thumbnail.png', 'cover.png']) {
     const bytes = await readAsset(path, 2 * 1024 * 1024, true);
     if (!bytes) continue;
@@ -63,7 +67,7 @@ async function validate() {
 }
 try {
   await validate();
-  console.log('Proposal formatting, equations, and optional images passed.');
+  console.log('Proposal formatting, equations, and optional images and sky pointing passed.');
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;
